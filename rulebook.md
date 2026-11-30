@@ -241,3 +241,4 @@ https://thefirstclass.kr/first/home 에서 '윤슬'의 글을 확인하세요.
 - 브리핑 탭 지도만 Finviz식(초록 오름 · 빨강 내림)으로 둔다. 사이트의 다른 화면은 한국식(빨강 오름 · 파랑 내림) 그대로.
 - 지도 위 "프리장" 버튼: 미국 프리장 동안 premarket.yml 이 20분마다 premarket.py 로 docs/premarket.json 갱신 (야후 시세 조회, 어제 종가 대비). 종가 업데이트 뒤엔 버튼이 사라짐.
 - 지도 기간 버튼 아래에 실제 기간(○/○ 종가 → ○/○ 종가)을 표시.
+- 깃허브 예약 실행이 늦거나 빠지면: 맥 launchd kr.yoonseul.kick 이 10분마다 kick.py 로 update.yml(kr 18:25 / us 06:35 지나도 안 됐을 때)·premarket.yml(25분 넘게 묵었을 때)을 대신 실행. 로그 insta/kick.log.
