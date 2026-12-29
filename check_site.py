@@ -95,6 +95,7 @@ if 'earnings.json' in files:
     e = json.loads(files['earnings.json'])
     check(len(e['stocks']) >= 150, '실적 조회 종목 수', f"{len(e['stocks'])}개")
     check('VRT' in e['stocks'], '실적 조회: 버티브홀딩스')
+    check('IONQ' in e['stocks'], '실적 조회: 아이온큐')
 
 # ── 3. 화면이 제대로 그려지는지 (설치된 크롬을 아이패드 화면 크기로 띄워 실제로 눌러 본다) ──
 ODD = re.compile(r'불러오지 못했|찾지 못했습니다|undefined|NaN')
@@ -110,6 +111,7 @@ pages = [
     ('실적 조회: 애플', '#earnings/AAPL', '.er-head', 1),
     ('실적 조회: 삼성전자', '#earnings/005930.KS', '.er-head', 1),
     ('실적 조회: 버티브', '#earnings/VRT', '.er-head', 1),
+    ('실적 조회: 아이온큐', '#earnings/IONQ', '.er-head', 1),
     ('용어 설명 탭', '#glossary', '.gl', 3),
     ('초보자 페이지', 'easy/', '#cos .card', 8),
 ]

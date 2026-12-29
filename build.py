@@ -96,7 +96,7 @@ US_NAMES = {
 }
 
 # 시장 목록에는 없지만 실적 조회 탭에서 볼 수 있게 추가하는 종목
-EARNINGS_EXTRA = {'VRT': '버티브홀딩스'}
+EARNINGS_EXTRA = {'VRT': '버티브홀딩스', 'IONQ': '아이온큐'}
 
 DOW = [
     'AAPL', 'AMGN', 'AMZN', 'AXP', 'BA', 'CAT', 'CRM', 'CSCO', 'CVX', 'DIS',
